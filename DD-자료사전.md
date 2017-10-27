@@ -1,4 +1,4 @@
-PC 리스트 Activity
+Main Activity
 * pcListAdatper : pc방 리스트아답터
 * pcFavorite[] : PC방 즐겨찾기 리스트 (int)
 * firstView : 첫 화면 위치 값(int)
@@ -9,8 +9,6 @@ PC 리스트 Activity
 * position4 : 나머지 주소값 (String)
 * GPS_X : gps 위도 값(float)
 * GPS_Y : gps 경도 값(float)
-
-설정 Activity
 * version : 버전 정보(String)
 
 지도 Activity
