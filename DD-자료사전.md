@@ -51,6 +51,7 @@ ListItem class
 * PC_ram : PC방 ram (String)
 * PC_totalSeat : PC방 총 좌석 (int)
 * PC_spaceSeat : PC방 남은 좌석 (int)
+* PC_price : PC방 시간당 가격 (int)
 
 ListAdapter class
 * ListItem[] : 각 PC방들의 배열
