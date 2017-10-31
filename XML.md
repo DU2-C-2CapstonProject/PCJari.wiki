@@ -2,7 +2,7 @@
 <table style="border:1px solid black">
     <thead>
         <tr>
-            <th>탭버튼</th>
+            <th>프래그먼트</th>
             <th>Fragment</th>
         </tr>
     </thead>
@@ -22,6 +22,30 @@
         <tr>
             <td>정보</td>
             <td>Information</td>
+        </tr>
+    </tbody>
+</table>
+</br>
+액티비티 구성
+<table style="border:1px solid black">
+    <thead>
+        <tr>
+            <th>액티비티</th>
+            <th>Activity</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>메인</td>
+            <td>MainActivity</td>
+        </tr>
+        <tr>
+            <td>상세 정보</td>
+            <td>DetailedInformation</td>
+        </tr>
+        <tr>
+            <td>좌석 현황</td>
+            <td></td>
         </tr>
     </tbody>
 </table>
